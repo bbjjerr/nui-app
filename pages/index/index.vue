@@ -3,9 +3,7 @@
     <view>这是从vscode的uniapp的页面</view>
     <button @click="handle">点击我</button>
     <uni-card>
-      <text
-        >这是一个基础卡片示例，内容较少，此示例展示了一个没有任何属性不带阴影的卡片。</text
-      >
+      <text>这里</text>
     </uni-card>
   </view>
 </template>
