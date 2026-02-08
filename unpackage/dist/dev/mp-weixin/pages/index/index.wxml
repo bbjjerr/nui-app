@@ -1,0 +1,1 @@
+<view class="content"><view>这是从vscode的uniapp的页面</view><button bindtap="{{a}}">点击我</button><button wx:if="{{c}}" u-s="{{['d']}}" bindclick="{{b}}" u-i="4a266744-0" bind:__l="__l" u-p="{{c}}">Ant Design Mobile 按钮</button></view>

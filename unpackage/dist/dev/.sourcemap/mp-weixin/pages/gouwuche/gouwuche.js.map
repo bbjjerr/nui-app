@@ -1,0 +1,1 @@
+{"version":3,"file":"gouwuche.js","sources":["pages/gouwuche/gouwuche.vue?type=page"],"sourcesContent":["import MiniProgramPage from '/Users/ash/Movies/uniapp/nui-app/pages/gouwuche/gouwuche.vue'\nwx.createPage(MiniProgramPage)"],"names":[],"mappings":";;;;;;;AACA,GAAG,WAAW,eAAe;"}

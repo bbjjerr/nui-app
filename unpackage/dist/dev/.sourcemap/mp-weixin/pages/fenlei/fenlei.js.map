@@ -1,0 +1,1 @@
+{"version":3,"file":"fenlei.js","sources":["pages/fenlei/fenlei.vue?type=page"],"sourcesContent":["import MiniProgramPage from '/Users/ash/Movies/uniapp/nui-app/pages/fenlei/fenlei.vue'\nwx.createPage(MiniProgramPage)"],"names":[],"mappings":";;;;;;;AACA,GAAG,WAAW,eAAe;"}

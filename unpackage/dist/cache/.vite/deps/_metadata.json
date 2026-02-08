@@ -1,0 +1,15 @@
+{
+  "hash": "429a406c",
+  "configHash": "abb47235",
+  "lockfileHash": "65a67186",
+  "browserHash": "6fcb789f",
+  "optimized": {
+    "antd-mobile": {
+      "src": "../../../../../../../../node_modules/antd-mobile/es/index.js",
+      "file": "antd-mobile.js",
+      "fileHash": "35584a1e",
+      "needsInterop": false
+    }
+  },
+  "chunks": {}
+}
